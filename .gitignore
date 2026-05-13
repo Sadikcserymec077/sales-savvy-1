@@ -1,0 +1,29 @@
+# === Backend ===
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.idea/
+
+# === Frontend (old) ===
+frontend/node_modules/
+frontend/dist/
+
+# === Frontend (new) ===
+sales-savvy-frontend/node_modules/
+sales-savvy-frontend/dist/
+
+# === Python venv (used for PDF extraction) ===
+venv/
+
+# === Extracted text files ===
+*.pdf.txt
+
+# === OS files ===
+.DS_Store
+*.swp
+*.swo
+
+# === IDE ===
+.idea/
+.vscode/
+*.iml
