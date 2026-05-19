@@ -16,7 +16,21 @@ export default function Home() {
           productAPI.getAll(),
           categoryAPI.getAll(),
         ]);
-        setFeaturedProducts(prodRes.data.slice(0, 4));
+        const allProducts = prodRes.data;
+        // Show top-rated products from diverse categories as featured
+        const sorted = [...allProducts].sort((a, b) => b.rating - a.rating);
+        // Pick top 8 from different categories
+        const seen = new Set();
+        const diverse = [];
+        for (const p of sorted) {
+          const cat = p.category?.name || '';
+          if (!seen.has(cat) || diverse.length >= 4) {
+            diverse.push(p);
+            seen.add(cat);
+          }
+          if (diverse.length >= 8) break;
+        }
+        setFeaturedProducts(diverse);
         setCategories(catRes.data);
       } catch (err) {
         console.error('Failed to load home data', err);
@@ -28,10 +42,11 @@ export default function Home() {
   }, []);
 
   const categoryIcons = {
-    Electronics: '🔌',
-    Fashion: '👗',
-    Home: '🏠',
-    Food: '🍕',
+    Smartphones: '📱', Laptops: '💻', Tablets: '📟',
+    Audio: '🎧', Smartwatches: '⌚', Televisions: '📺',
+    'Mens Fashion': '👔', 'Womens Fashion': '👗',
+    'Home Appliances': '🏠', 'Beauty & Personal Care': '💄',
+    'Sports & Fitness': '⚽', Accessories: '🕶️',
   };
 
   return (
@@ -51,8 +66,8 @@ export default function Home() {
             </Link>
           </div>
           <div className="hero-stats">
-            <div className="stat"><strong>12+</strong><span>Products</span></div>
-            <div className="stat"><strong>4</strong><span>Categories</span></div>
+            <div className="stat"><strong>194</strong><span>Products</span></div>
+            <div className="stat"><strong>24</strong><span>Categories</span></div>
             <div className="stat"><strong>4.7★</strong><span>Avg Rating</span></div>
           </div>
         </div>

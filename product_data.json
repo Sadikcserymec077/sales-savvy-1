@@ -1,0 +1,98 @@
+{
+"categories": {
+  "Smartphones": "Latest smartphones from top brands",
+  "Laptops": "High-performance laptops for work and play",
+  "Tablets": "Tablets for productivity and entertainment",
+  "Audio": "Headphones, earbuds and speakers",
+  "Smartwatches": "Wearables and fitness trackers",
+  "Televisions": "Smart TVs and displays",
+  "Mens Fashion": "Clothing and footwear for men",
+  "Womens Fashion": "Clothing and footwear for women",
+  "Home Appliances": "Essential appliances for every home",
+  "Beauty & Personal Care": "Grooming, skincare and beauty",
+  "Sports & Fitness": "Sports gear and fitness equipment",
+  "Accessories": "Bags, sunglasses and more"
+},
+"products": [
+  ["iPhone 16 Pro Max 256GB","A18 Pro chip, 48MP camera, titanium design, all-day battery",159999,179999,4.8,12450,"Best Seller","Smartphones","https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-deserttitanium?wid=400"],
+  ["Samsung Galaxy S25 Ultra","Snapdragon 8 Elite, S Pen, 200MP camera, 6.9-inch AMOLED",134999,149999,4.7,8920,"Top Rated","Smartphones","https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400&h=400&fit=crop"],
+  ["OnePlus 13 5G","Snapdragon 8 Elite, 6000mAh, Hasselblad camera, 120Hz",69999,74999,4.6,6540,null,"Smartphones","https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400&h=400&fit=crop"],
+  ["Google Pixel 9 Pro","Tensor G4, 50MP triple camera, AI features, 7yr updates",109999,119999,4.5,4230,null,"Smartphones","https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=400&fit=crop"],
+  ["iPhone 16 128GB","A18 chip, 48MP Fusion camera, USB-C, Dynamic Island",89999,99999,4.7,15600,"Best Seller","Smartphones","https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-ultramarine?wid=400"],
+  ["Samsung Galaxy A55 5G","Super AMOLED, 50MP OIS, IP67, 5000mAh battery",34999,39999,4.3,9870,null,"Smartphones","https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=400&h=400&fit=crop"],
+  ["Nothing Phone 3","Glyph interface, Snapdragon 8s Gen 4, Nothing OS 3.0",39999,44999,4.4,3210,null,"Smartphones","https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400&h=400&fit=crop"],
+  ["Xiaomi 15 Pro","Leica optics, Snapdragon 8 Elite, 120W HyperCharge",49999,54999,4.5,5430,null,"Smartphones","https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=400&h=400&fit=crop"],
+
+  ["Apple MacBook Air M4 15-inch","M4 chip, 24GB RAM, 512GB SSD, Liquid Retina, 18hr battery",149999,164999,4.9,7830,"Best Seller","Laptops","https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop"],
+  ["Dell XPS 16 2025","Intel Core Ultra 9, 32GB, 1TB SSD, 4K OLED touch",179999,199999,4.6,3240,null,"Laptops","https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?w=400&h=400&fit=crop"],
+  ["HP Spectre x360 16","Core Ultra 7, 16GB, 1TB, 2-in-1 OLED convertible",169999,184999,4.5,2560,null,"Laptops","https://images.unsplash.com/photo-1544099858-75feeb57f01b?w=400&h=400&fit=crop"],
+  ["ASUS ROG Zephyrus G16","Core Ultra 9, RTX 5080, 32GB, 240Hz OLED gaming",199999,224999,4.8,5670,"Best Seller","Laptops","https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&h=400&fit=crop"],
+  ["MacBook Pro M4 Pro 14-inch","M4 Pro, 24GB, 1TB SSD, Liquid Retina XDR, pro workflows",219999,239999,4.9,6120,"Top Rated","Laptops","https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400&h=400&fit=crop"],
+  ["Lenovo IdeaPad Slim 5","Ryzen 7 8845HS, 16GB, 512GB, 16-inch 2.5K IPS",74999,84999,4.4,4560,null,"Laptops","https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=400&fit=crop"],
+
+  ["iPad Air M3 11-inch","M3 chip, 128GB, Liquid Retina, Pencil Pro support",74999,84999,4.8,6540,"Best Seller","Tablets","https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/ipad-air-select-wifi-blue-202503?wid=400"],
+  ["Samsung Galaxy Tab S10 Ultra","Snapdragon 8 Gen 3, 14.6-inch AMOLED, S Pen",109999,124999,4.6,3210,null,"Tablets","https://images.unsplash.com/photo-1561154464-82e9adf32764?w=400&h=400&fit=crop"],
+  ["iPad Mini 7th Gen","A17 Pro chip, 8.3-inch, Apple Pencil, portable power",54999,59999,4.7,4890,null,"Tablets","https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=400&fit=crop"],
+  ["OnePlus Pad 2","Snapdragon 8 Gen 3, 12.1-inch 3K, 9510mAh battery",39999,44999,4.5,2340,null,"Tablets","https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=400&h=400&fit=crop"],
+
+  ["Sony WH-1000XM5","Industry-leading ANC, 40hr battery, multipoint, LDAC",29999,34999,4.9,9870,"Best Seller","Audio","https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop"],
+  ["Apple AirPods Pro 3","Adaptive Audio, H3 chip, MagSafe, spatial audio",24999,27999,4.8,18760,"Best Seller","Audio","https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/airpods-pro-2-hero-select-202409?wid=400"],
+  ["Samsung Galaxy Buds 3 Pro","Intelligent ANC, 360 Audio, blade design",19999,22999,4.6,7650,null,"Audio","https://images.unsplash.com/photo-1590658268037-6bf12f032f55?w=400&h=400&fit=crop"],
+  ["JBL Charge 5 Speaker","PartyBoost, IP67 waterproof, 20hr battery",14999,17999,4.6,6540,null,"Audio","https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop"],
+  ["Bose QuietComfort Ultra","Spatial audio, world-class ANC, 24hr battery",34999,39999,4.7,5430,"Top Rated","Audio","https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=400&h=400&fit=crop"],
+  ["boAt Rockerz 551ANC","Hybrid ANC, 100hr playback, 40mm drivers",2999,4999,4.3,23450,"Hot Deal","Audio","https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop"],
+
+  ["Apple Watch Ultra 2","Titanium, 36hr battery, precision GPS, dive computer",89999,99999,4.9,8760,"Best Seller","Smartwatches","https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=400&h=400&fit=crop"],
+  ["Samsung Galaxy Watch 7","Wear OS, BioActive sensor, sapphire crystal",34999,39999,4.5,5430,null,"Smartwatches","https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=400&h=400&fit=crop"],
+  ["Apple Watch Series 10","Thinnest ever, health sensors, always-on Retina",49999,54999,4.8,9870,"Best Seller","Smartwatches","https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=400&h=400&fit=crop"],
+  ["Noise ColorFit Pro 6 Max","1.96-inch AMOLED, BT calling, SpO2, 150+ faces",4999,6999,4.2,12340,"Hot Deal","Smartwatches","https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=400&h=400&fit=crop"],
+  ["Fitbit Charge 6","Advanced health metrics, GPS, Google apps, 7-day battery",12999,16999,4.5,8760,null,"Smartwatches","https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400&h=400&fit=crop"],
+
+  ["Samsung Crystal 4K 55-inch","4K UHD, Crystal Processor, Smart Hub, HDR10+",49999,59999,4.5,7650,null,"Televisions","https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=400&fit=crop"],
+  ["LG OLED C4 65-inch","4K OLED evo, α9 Gen7 AI, Dolby Vision, webOS",159999,189999,4.8,4230,"Top Rated","Televisions","https://images.unsplash.com/photo-1461151304267-38535e780c79?w=400&h=400&fit=crop"],
+  ["Sony Bravia 9 55-inch","Mini LED, XR Processor, Dolby Atmos, Google TV",189999,219999,4.7,2560,null,"Televisions","https://images.unsplash.com/photo-1558888401-3cc1de77652d?w=400&h=400&fit=crop"],
+  ["Mi Smart TV 5X 55-inch","4K HDR, Dolby Vision, PatchWall, 30W speakers",38999,44999,4.3,12340,"Hot Deal","Televisions","https://images.unsplash.com/photo-1571415060716-baff5f717f37?w=400&h=400&fit=crop"],
+
+  ["Nike Air Max Dn 2025","Dynamic Air cushioning, Flyknit upper, bold design",14999,17999,4.7,6540,"Top Rated","Mens Fashion","https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop"],
+  ["Levi's 511 Slim Fit Jeans","Classic slim fit, stretch denim, versatile wash",3999,5499,4.5,18760,null,"Mens Fashion","https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop"],
+  ["Allen Solly Formal Shirt","Premium cotton, wrinkle-free, spread collar",2499,3299,4.4,7650,null,"Mens Fashion","https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop"],
+  ["Adidas Ultraboost Light 2025","BOOST midsole, Primeknit upper, Continental sole",16999,19999,4.8,8760,"Best Seller","Mens Fashion","https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=400&fit=crop"],
+  ["US Polo Assn Polo T-Shirt","Classic polo, 100% cotton, embroidered logo",1799,2499,4.3,9870,null,"Mens Fashion","https://images.unsplash.com/photo-1625910513413-5fc830c70cb3?w=400&h=400&fit=crop"],
+  ["Raymond Blazer","Premium fabric, slim fit, notch lapel, formal wear",5999,7999,4.6,3210,null,"Mens Fashion","https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400&h=400&fit=crop"],
+  ["Woodland Leather Boots","Genuine leather, rugged outsole, adventure ready",6499,7999,4.5,12340,null,"Mens Fashion","https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=400&h=400&fit=crop"],
+
+  ["Anita Dongre A-Line Kurta","Premium cotton, block print, festive ready",6999,8999,4.7,3450,"Top Rated","Womens Fashion","https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=400&fit=crop"],
+  ["Biba Cotton Palazzo Set","Comfortable cotton, ethnic prints, daily wear",2999,3999,4.4,8760,null,"Womens Fashion","https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=400&fit=crop"],
+  ["Nike Air Zoom Pegasus 41","Responsive foam, breathable mesh, running shoe",12999,14999,4.7,7650,"Top Rated","Womens Fashion","https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop"],
+  ["FabIndia Silk Saree","Pure handwoven silk, traditional motifs, wedding",8999,12999,4.8,2340,"Best Seller","Womens Fashion","https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=400&fit=crop"],
+  ["Lavie Tote Bag","Faux leather, structured, multiple compartments",2999,4499,4.4,9870,null,"Womens Fashion","https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=400&fit=crop"],
+  ["Metro Block Heels","Embellished design, cushioned footbed, party wear",4499,5999,4.3,4560,null,"Womens Fashion","https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=400&fit=crop"],
+  ["W Ethnic Printed Kurta","Contemporary ethnic, A-line cut, office to festive",1999,2799,4.2,12340,null,"Womens Fashion","https://images.unsplash.com/photo-1583391733975-a1b04e0a83a4?w=400&h=400&fit=crop"],
+
+  ["Dyson V15 Detect Vacuum","Laser dust detection, HEPA filtration, 60min runtime",64999,74999,4.7,4560,"Top Rated","Home Appliances","https://images.unsplash.com/photo-1558317374-067fb5f30001?w=400&h=400&fit=crop"],
+  ["Samsung Inverter Split AC 1.5T","5-star energy rating, AI auto cooling, Wi-Fi",44999,54999,4.5,6540,null,"Home Appliances","https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=400&h=400&fit=crop"],
+  ["Philips Air Fryer XXL","Rapid Air tech, 1.4kg capacity, digital display",14999,17999,4.6,8760,null,"Home Appliances","https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=400&h=400&fit=crop"],
+  ["Bosch Front Load Washing Machine","8kg, inverter motor, 15 programs, anti-stain",42999,49999,4.5,5430,null,"Home Appliances","https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=400&h=400&fit=crop"],
+  ["Instant Pot Duo Plus 6L","9-in-1 cooker, pressure cook, slow cook, steam",9999,12999,4.7,12340,"Best Seller","Home Appliances","https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=400&fit=crop"],
+
+  ["Philips OneBlade Pro","Trim, edge, shave any length, dual protection",3999,4999,4.4,15600,null,"Beauty & Personal Care","https://images.unsplash.com/photo-1585652757141-8837d027e043?w=400&h=400&fit=crop"],
+  ["Dyson Airwrap Complete","Multi-styler, Coanda effect, multiple attachments",44999,49999,4.7,3210,"Top Rated","Beauty & Personal Care","https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=400&fit=crop"],
+  ["Minimalist 10% Niacinamide Serum","Oil control, pore reduction, fragrance-free",599,799,4.5,34560,"Best Seller","Beauty & Personal Care","https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop"],
+  ["MAC Ruby Woo Lipstick","Iconic blue-red, matte finish, long-wearing",1950,2200,4.8,28900,"Best Seller","Beauty & Personal Care","https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400&h=400&fit=crop"],
+  ["Cetaphil Gentle Cleanser 500ml","Soap-free, dermatologist recommended, sensitive skin",899,1099,4.6,23450,null,"Beauty & Personal Care","https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop"],
+  ["Braun Series 9 Pro Shaver","ProLift trimmer, 5 shaving elements, wet & dry",19999,24999,4.6,5670,null,"Beauty & Personal Care","https://images.unsplash.com/photo-1621607505837-03643dbee5a3?w=400&h=400&fit=crop"],
+
+  ["Boldfit Adjustable Dumbbells 20kg","5-in-1 weight, anti-slip grip, home gym",6999,9999,4.6,5670,null,"Sports & Fitness","https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=400&fit=crop"],
+  ["Yonex Nanoflare 800 Racquet","Ultra-light badminton, Torayca frame",8999,11999,4.7,3210,"Top Rated","Sports & Fitness","https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=400&h=400&fit=crop"],
+  ["Nike Dri-FIT Running Tee","Moisture-wicking, reflective, lightweight",2499,3499,4.4,12340,null,"Sports & Fitness","https://images.unsplash.com/photo-1518459031867-a89b944bffe4?w=400&h=400&fit=crop"],
+  ["Strauss Yoga Mat 6mm","Extra thick NBR foam, anti-skid, carrying strap",1499,2499,4.3,18760,"Hot Deal","Sports & Fitness","https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=400&fit=crop"],
+  ["Under Armour Gym Gloves","HeatGear fabric, strategic padding, weight training",1999,2999,4.3,6540,null,"Sports & Fitness","https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=400&fit=crop"],
+
+  ["Ray-Ban Aviator Classic","Crystal green lenses, gold frame, UV400",14999,17999,4.8,15600,"Best Seller","Accessories","https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop"],
+  ["Wildcraft Trekking Backpack 45L","Rain cover, padded back, trekking & travel",4999,6999,4.7,8760,"Best Seller","Accessories","https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop"],
+  ["Fastrack UV Sunglasses","Stylish frames, UV protection, lightweight",999,1499,4.1,34560,null,"Accessories","https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=400&fit=crop"],
+  ["Hidesign Leather Satchel","Genuine leather, brass hardware, handcrafted",7999,9999,4.6,3210,"Top Rated","Accessories","https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=400&fit=crop"],
+  ["Skybags Casual Backpack 30L","Laptop compartment, water resistant, daily use",1999,2999,4.3,12340,null,"Accessories","https://images.unsplash.com/photo-1581605405669-fcdf81165b94?w=400&h=400&fit=crop"],
+  ["Titan Raga Women Watch","Analog, mother of pearl dial, leather strap",7999,9999,4.5,5670,null,"Accessories","https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=400&fit=crop"]
+]
+}

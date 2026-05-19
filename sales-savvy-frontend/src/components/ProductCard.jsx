@@ -1,6 +1,6 @@
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { HiShoppingCart, HiStar } from 'react-icons/hi';
 
 export default function ProductCard({ product }) {
@@ -12,7 +12,9 @@ export default function ProductCard({ product }) {
     ? Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)
     : 0;
 
-  const handleAddToCart = () => {
+  const handleAddToCart = (e) => {
+    e.preventDefault();
+    e.stopPropagation();
     if (!isAuthenticated) {
       navigate('/login');
       return;
@@ -21,7 +23,7 @@ export default function ProductCard({ product }) {
   };
 
   return (
-    <div className="product-card">
+    <Link to={`/products/${product.id}`} className="product-card" style={{ textDecoration: 'none', color: 'inherit' }}>
       {product.badge && <span className="product-badge">{product.badge}</span>}
       {discount > 0 && <span className="product-discount">-{discount}%</span>}
 
@@ -52,6 +54,6 @@ export default function ProductCard({ product }) {
           <span>Add to Cart</span>
         </button>
       </div>
-    </div>
+    </Link>
   );
 }

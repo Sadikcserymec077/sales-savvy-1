@@ -19,10 +19,10 @@ export default function Footer() {
           <div className="footer-section">
             <h4>Categories</h4>
             <ul>
-              <li><a href="/products?category=Electronics">Electronics</a></li>
-              <li><a href="/products?category=Fashion">Fashion</a></li>
-              <li><a href="/products?category=Home">Home</a></li>
-              <li><a href="/products?category=Food">Food</a></li>
+              <li><a href="/products?category=Smartphones">Smartphones</a></li>
+              <li><a href="/products?category=Laptops">Laptops</a></li>
+              <li><a href="/products?category=Fragrances">Fragrances</a></li>
+              <li><a href="/products?category=Groceries">Groceries</a></li>
             </ul>
           </div>
           <div className="footer-section">

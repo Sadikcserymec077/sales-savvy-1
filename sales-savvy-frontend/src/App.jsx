@@ -8,9 +8,11 @@ import Home from './pages/Home';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Products from './pages/Products';
+import ProductDetail from './pages/ProductDetail';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
 import Orders from './pages/Orders';
+import AIChatbot from './components/AIChatbot';
 
 function ProtectedRoute({ children }) {
   const { isAuthenticated, loading } = useAuth();
@@ -28,12 +30,14 @@ function AppRoutes() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/products" element={<Products />} />
+          <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/cart" element={<ProtectedRoute><Cart /></ProtectedRoute>} />
           <Route path="/checkout" element={<ProtectedRoute><Checkout /></ProtectedRoute>} />
           <Route path="/orders" element={<ProtectedRoute><Orders /></ProtectedRoute>} />
         </Routes>
       </main>
       <Footer />
+      <AIChatbot />
     </>
   );
 }
@@ -49,9 +53,10 @@ export default function App() {
             toastOptions={{
               duration: 3000,
               style: {
-                background: '#1a1a2e',
-                color: '#e0e0e0',
-                border: '1px solid rgba(139, 92, 246, 0.3)',
+                background: '#fff',
+                color: '#1a1a2e',
+                border: '1px solid #e5e7eb',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
               },
             }}
           />
