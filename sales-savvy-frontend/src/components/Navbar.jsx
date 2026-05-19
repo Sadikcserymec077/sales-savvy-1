@@ -5,7 +5,7 @@ import { HiShoppingCart, HiUser, HiLogout, HiMenu, HiX, HiSearch } from 'react-i
 import { useState } from 'react';
 
 export default function Navbar() {
-  const { user, isAuthenticated, logout } = useAuth();
+  const { user, isAuthenticated, isAdmin, logout } = useAuth();
   const { cartCount } = useCart();
   const navigate = useNavigate();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -53,6 +53,9 @@ export default function Navbar() {
 
           {isAuthenticated ? (
             <>
+              {isAdmin && (
+                <Link to="/admin" className="nav-link" onClick={() => setMobileOpen(false)}>Admin</Link>
+              )}
               <Link to="/orders" className="nav-link" onClick={() => setMobileOpen(false)}>My Orders</Link>
               <Link to="/cart" className="nav-link cart-link" onClick={() => setMobileOpen(false)}>
                 <HiShoppingCart />

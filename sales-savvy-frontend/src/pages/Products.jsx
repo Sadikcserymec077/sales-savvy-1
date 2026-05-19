@@ -12,10 +12,16 @@ export default function Products() {
   const [searchQuery, setSearchQuery] = useState(searchParams.get('search') || '');
 
   const activeCategory = searchParams.get('category') || '';
+  const maxPrice = searchParams.get('maxPrice') || '';
+  const minPrice = searchParams.get('minPrice') || '';
 
   useEffect(() => {
     categoryAPI.getAll().then((res) => setCategories(res.data)).catch(console.error);
   }, []);
+
+  useEffect(() => {
+    setSearchQuery(searchParams.get('search') || '');
+  }, [searchParams]);
 
   useEffect(() => {
     const fetchProducts = async () => {
@@ -24,6 +30,8 @@ export default function Products() {
         const params = {};
         if (activeCategory) params.category = activeCategory;
         if (searchParams.get('search')) params.search = searchParams.get('search');
+        if (maxPrice) params.maxPrice = maxPrice;
+        if (minPrice) params.minPrice = minPrice;
         const res = await productAPI.getAll(params);
         setProducts(res.data);
       } catch (err) {
@@ -89,9 +97,21 @@ export default function Products() {
               {cat.name}
             </button>
           ))}
+          {maxPrice && (
+            <button
+              className="filter-chip active"
+              onClick={() => {
+                const newParams = new URLSearchParams(searchParams);
+                newParams.delete('maxPrice');
+                setSearchParams(newParams);
+              }}
+            >
+              Under {maxPrice}
+            </button>
+          )}
         </div>
 
-        {(activeCategory || searchParams.get('search')) && (
+        {(activeCategory || searchParams.get('search') || maxPrice || minPrice) && (
           <button className="clear-filters" onClick={clearFilters}>
             <HiX /> Clear Filters
           </button>

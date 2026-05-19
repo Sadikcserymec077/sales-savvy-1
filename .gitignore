@@ -27,3 +27,8 @@ venv/
 .idea/
 .vscode/
 *.iml
+
+# === Environment / Secrets ===
+.env
+.env.*
+!.env.example

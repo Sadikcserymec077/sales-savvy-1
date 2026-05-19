@@ -22,16 +22,11 @@ public class ProductController {
     @GetMapping
     public ResponseEntity<List<Product>> getProducts(
             @RequestParam(required = false) String category,
-            @RequestParam(required = false) String search
+            @RequestParam(required = false) String search,
+            @RequestParam(required = false) Double minPrice,
+            @RequestParam(required = false) Double maxPrice
     ) {
-        List<Product> products;
-        if (search != null && !search.isBlank()) {
-            products = productService.searchProducts(search);
-        } else if (category != null && !category.isBlank()) {
-            products = productService.getProductsByCategory(category);
-        } else {
-            products = productService.getProducts();
-        }
+        List<Product> products = productService.getFilteredProducts(category, search, minPrice, maxPrice);
         return ResponseEntity.ok(products);
     }
 

@@ -28,6 +28,18 @@ public class ProductService {
     }
 
     /**
+     * Get all products with optional filters.
+     */
+    public List<Product> getFilteredProducts(String category, String search, Double minPrice, Double maxPrice) {
+        return productRepository.findAll().stream()
+                .filter(p -> category == null || category.isBlank() || (p.getCategory() != null && p.getCategory().getName().equalsIgnoreCase(category)))
+                .filter(p -> search == null || search.isBlank() || (p.getName() != null && p.getName().toLowerCase().contains(search.toLowerCase())))
+                .filter(p -> minPrice == null || p.getPrice() >= minPrice)
+                .filter(p -> maxPrice == null || p.getPrice() <= maxPrice)
+                .toList();
+    }
+
+    /**
      * Get a product by ID.
      */
     public Product getProductById(Long id) {
